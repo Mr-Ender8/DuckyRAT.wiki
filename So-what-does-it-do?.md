@@ -1,0 +1,1 @@
+This is a collection of scripts used to put a RAT (Remove-Administration Tool) on a victim's computer in order to run malicious commands. You can run any commands you want on all of the connected computers at the same time.
